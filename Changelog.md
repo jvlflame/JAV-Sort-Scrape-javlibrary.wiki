@@ -1,0 +1,45 @@
+### v1.4.5
+- Add option to keep original thumbnail (800x533) aspect ratio cover as `$name-thumb.jpg`
+- Add script edit_covers.py to crop covers of already-scraped files recursively. Check documentation under [how to run](#How-To-Run) for more information.
+    - New settings to manage covers
+        - scraped-covers-path
+        - keep-original-cover
+
+### v1.4.4
+- Add option to crop cover image to poster (378x533) aspect ratio
+- Fix html txt file not moving into folder if file already exists
+
+### v1.4.3
+- Add -Prompt parameter to Set-JAVNfo.ps1 to show changes before confirming. To remove, remove the parameter in the Set-JAVNfo.ps1 script on the last line
+- Add option to add video genre as a 'tag' metadata option to allow for multi-genre/tag sorting in Jellyfin
+- Fix video title erroring out and not writing to the proper file for some files
+
+### v1.4.2
+- Fix Set-JAVNfo.ps1 not finding metadata files txt metadata files for "t28" and titles with only 1 letter
+
+### v1.4.1
+- Fix paths containing square brackets error read/write through Set-JAVNfo.ps1
+
+### v1.4
+- Added option to include video genres in metadata nfo file
+- Moved additional metadata options to bottom of settings.ini
+
+### v1.3
+- Added option in settings "include-html-txt" to create a html text file to parse and create Emby/Jellyfin/Kodi metadata
+- Added Set-JAVNfo.ps1 script to create .nfo metadata from html text file
+- Added option in settings "include-cover-all" to create a cover .jpg for each video file
+- Changed renaming of cover to match video renaming for multiple part videos
+
+### v1.2
+- Fixed an issue where the program wouldn’t stop early during a problematic file
+- Fixed an issue due to Cloudflare being added to javlibrary. This requires significantly
+more setup from you, sorry about that but it was necessary.
+- Fixed some issues where certain filenames didn’t sort properly because the name had
+other portions that looked like IDs
+
+### v1.1
+- Fixed an issue where the program failed to work after javlibrary changed their HTML
+structure for pages.
+- Videos no longer have to be named correctly. The sorter can now determine what the ID
+of the video is even if it has nonsense in the name. This may not work for every single
+name, so please message me if you find ones that fail.
