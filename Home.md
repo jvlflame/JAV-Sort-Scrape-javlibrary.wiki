@@ -22,17 +22,17 @@
 ### v1.4.1
 - Fix paths containing square brackets error read/write through Set-JAVNfo.ps1
 
-### v1.4
+### v1.4.0
 - Added option to include video genres in metadata nfo file
 - Moved additional metadata options to bottom of settings.ini
 
-### v1.3
+### v1.3.0
 - Added option in settings "include-html-txt" to create a html text file to parse and create Emby/Jellyfin/Kodi metadata
 - Added Set-JAVNfo.ps1 script to create .nfo metadata from html text file
 - Added option in settings "include-cover-all" to create a cover .jpg for each video file
 - Changed renaming of cover to match video renaming for multiple part videos
 
-### v1.2
+### v1.2.0
 - Fixed an issue where the program wouldn’t stop early during a problematic file
 - Fixed an issue due to Cloudflare being added to javlibrary. This requires significantly
 more setup from you, sorry about that but it was necessary.
