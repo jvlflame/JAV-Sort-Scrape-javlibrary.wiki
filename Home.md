@@ -1,12 +1,12 @@
 # Changelog
 
-### v.1.5.1 (Current version)
+### v.1.5.1 (Sep 2, 2019) - Current version
 
 -   Fixes
     -   Fix error causing nfo metadata file not being read by Emby
     -   Fix Set-JAVNfo.ps1 file compatibility with PowerShell Core 6.0+
 
-### v1.5.0 (broken build)
+### v1.5.0 (Sep 2, 2019) - **broken build**
 
 -   Additions
     -   Scrape R18.com actor thumbnails and push to Emby/Jellyfin
@@ -18,33 +18,33 @@
     -   Widen .jpg file match to crop all covers properly in edit_covers.py
     -   Fix encoding option on javlibrary html to allow better reading of special characters
 
-### v1.4.5
+### v1.4.5 (Aug 6, 2019)
 - Add option to keep original thumbnail cover as `$name-thumb.jpg`
 - Add script edit_covers.py to crop covers of already-scraped files recursively. Check documentation under [how to run](#How-To-Run) for more information.
     - New settings to manage covers
         - scraped-covers-path
         - keep-original-cover
 
-### v1.4.4
+### v1.4.4 (Aug 6, 2019)
 - Add option to crop cover image to poster size
 - Fix html txt file not moving into folder if file already exists
 
-### v1.4.3
+### v1.4.3 (Aug 3, 2019)
 - Add -Prompt parameter to Set-JAVNfo.ps1 to show changes before confirming. To remove, remove the parameter in the Set-JAVNfo.ps1 script on the last line
 - Add option to add video genre as a 'tag' metadata option to allow for multi-genre/tag sorting in Jellyfin
 - Fix video title erroring out and not writing to the proper file for some files
 
-### v1.4.2
+### v1.4.2 (Aug 3, 2019)
 - Fix Set-JAVNfo.ps1 not finding metadata files txt metadata files for "t28" and titles with only 1 letter
 
-### v1.4.1
+### v1.4.1 (July 27, 2019)
 - Fix paths containing square brackets error read/write through Set-JAVNfo.ps1
 
-### v1.4.0
+### v1.4.0 (July 25, 2019)
 - Added option to include video genres in metadata nfo file
 - Moved additional metadata options to bottom of settings.ini
 
-### v1.3.0
+### v1.3.0 (July 24, 2019)
 - Added option in settings "include-html-txt" to create a html text file to parse and create Emby/Jellyfin/Kodi metadata
 - Added Set-JAVNfo.ps1 script to create .nfo metadata from html text file
 - Added option in settings "include-cover-all" to create a cover .jpg for each video file
