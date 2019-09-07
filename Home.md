@@ -1,6 +1,16 @@
 # Changelog
+### v.1.5.2 (Sep 9, 2019) - Current version
 
-### v.1.5.1 (Sep 2, 2019) - Current version
+-   Additions
+    -   Add setting to prefer r18 title for video metadata
+    -   Add setting to run sort_jav.py without renaming video files
+
+-   Fixes
+    -   Fix html causing inconsistencies on video titles in Emby
+    -   Fix Set-JAVNfo.ps1 not writing metadata for videos with naming starting with "R18"
+    -   Fix R18 titles not scraping with PowerShell 6.0+
+
+### v.1.5.1 (Sep 2, 2019)
 
 -   Fixes
     -   Fix error causing nfo metadata file not being read by Emby
