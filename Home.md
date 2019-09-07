@@ -2,8 +2,8 @@
 ### v.1.5.2 (Sep 9, 2019) - Current version
 
 -   Additions
-    -   Add setting to prefer r18 title for video metadata
-    -   Add setting to run sort_jav.py without renaming video files
+    -   Add setting `prefer-r18-title` to prefer r18 title for video metadata
+    -   Add setting `do-not-rename-file` to run sort_jav.py without renaming video files
 
 -   Fixes
     -   Fix html causing inconsistencies on video titles in Emby
