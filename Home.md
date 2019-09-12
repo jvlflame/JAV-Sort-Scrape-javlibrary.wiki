@@ -1,10 +1,17 @@
 # Changelog
-### v.1.5.2 (Sep 9, 2019) - Current version
+### v 1.5.3 (Sep 11, 2019) - Current release
 
 -   Additions
-    -   Add setting `prefer-r18-title` to prefer r18 title for video metadata
-    -   Add setting `do-not-rename-file` to run sort_jav.py without renaming video files
+    - Add setting `scrape-r18-other-metadata` to scrape and set R18.com metadata for series and video director
+    - **Experimental** - Add script `Sort-7mmtv.ps1` to scrape and set 7mmtv.tv metadata for uncensored and amateur JAV
+-   Fixes
+    - Fix setting `do-not-rename-file` causing script to break when setting is true
 
+### v.1.5.2 (Sep 9, 2019)
+
+-   Additions
+    -   Add setting `prefer-r18-title` to prefer R18.com title for video metadata
+    -   ~~Add setting `do-not-rename-file` to run sort_jav.py without renaming video files~~ **Removed Sep 10, 2019 due to breaking bug**
 -   Fixes
     -   Fix html causing inconsistencies on video titles in Emby
     -   Fix Set-JAVNfo.ps1 not writing metadata for videos with naming starting with "R18"
